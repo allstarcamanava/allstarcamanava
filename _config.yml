@@ -1,0 +1,43 @@
+# ============================================================
+# Jekyll configuration — Rotary E-Club of All Star CAMANAVA
+# ============================================================
+
+title: Rotary E-Club of All Star CAMANAVA
+description: >-
+  Rotary E-Club of All Star CAMANAVA — a non-governmental service
+  organization serving Caloocan, Malabon, Navotas and Valenzuela.
+  Bulletins, announcements, blog posts, projects, trivia and club history.
+
+# --- Deployment settings -------------------------------------
+# url: the domain the site is served from, no trailing slash.
+#   - Custom domain:            https://www.yourdomain.org
+#   - GitHub user/org page:     https://yourusername.github.io
+#   - GitHub project page:      https://yourusername.github.io
+url: ""
+
+# baseurl: the subpath the site lives under, no trailing slash.
+#   - Custom domain or user/org page (repo named <user>.github.io): leave as ""
+#   - GitHub *project* page (e.g. github.com/you/rotary-site):
+#       set this to "/rotary-site" (your repo name, with leading slash)
+#     This value is read by the on-page router (see index.html) so
+#     in-page navigation and the browser's back/forward buttons keep
+#     working correctly no matter which of the two cases applies.
+baseurl: ""
+
+# --- Build settings --------------------------------------------
+markdown: kramdown
+permalink: /:title/
+
+# index.html has its own YAML front matter (layout: null) so Jekyll
+# renders it standalone with no theme wrapper — no additional
+# layout/theme configuration is needed here.
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - package.json
+  - package-lock.json
+  - tina
