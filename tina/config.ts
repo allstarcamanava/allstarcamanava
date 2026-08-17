@@ -1,4 +1,4 @@
-    // Commit to main
+    // Tina config for Allstar Camanava
 import { defineConfig } from "tinacms";
 
 const branch =
