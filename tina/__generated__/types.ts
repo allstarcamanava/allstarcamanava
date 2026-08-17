@@ -1070,7 +1070,7 @@ export const ExperimentalGetTinaClient = () =>
   getSdk(
     generateRequester(
       createClient({
-        url: "http://localhost:4001/graphql",
+        url: "https://content.tinajs.io/1.6/content/67c81c80-bfb2-431f-b38c-8f5ef2abb315/github/main",
         queries,
       })
     )
