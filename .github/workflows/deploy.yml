@@ -39,6 +39,15 @@ jobs:
       - name: Install Jekyll deps
         run: bundle install
 
+      # 🔍 Debug step goes here
+      - name: Debug Tina env
+        env:
+          NEXT_PUBLIC_TINA_CLIENT_ID: ${{ secrets.NEXT_PUBLIC_TINA_CLIENT_ID }}
+          TINA_TOKEN: ${{ secrets.TINA_TOKEN }}
+        run: |
+          echo "Has clientId? ${NEXT_PUBLIC_TINA_CLIENT_ID:+yes}"
+          echo "Has token? ${TINA_TOKEN:+yes}"
+
       - name: Build site (Tina + Jekyll)
         env:
           NEXT_PUBLIC_TINA_CLIENT_ID: ${{ secrets.NEXT_PUBLIC_TINA_CLIENT_ID }}
