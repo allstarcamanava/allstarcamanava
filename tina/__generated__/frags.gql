@@ -1,0 +1,62 @@
+fragment SiteParts on Site {
+  __typename
+  hero {
+    __typename
+    eyebrow
+    heading_line1
+    heading_emphasis
+    heading_line2
+    description
+  }
+  about {
+    __typename
+    eyebrow
+    intro
+    quote
+  }
+  stats {
+    __typename
+    cities_count
+    cities_label
+  }
+  contact {
+    __typename
+    email
+    phone_available
+    phone_number
+    service_area
+    address_note
+    facebook_url
+  }
+}
+
+fragment ServicesParts on Services {
+  __typename
+  items {
+    __typename
+    number
+    emoji
+    title
+    description
+  }
+}
+
+fragment HistoryParts on History {
+  __typename
+  items {
+    __typename
+    number
+    title
+    description
+  }
+}
+
+fragment BulletinParts on Bulletin {
+  __typename
+  items {
+    __typename
+    icon
+    title
+    description
+  }
+}

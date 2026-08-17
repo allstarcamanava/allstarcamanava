@@ -6,7 +6,7 @@
     "build": "tinacms build && bundle exec jekyll build"
   },
   "devDependencies": {
-    "tinacms": "^2",
-    "@tinacms/cli": "^1"
+    "@tinacms/cli": "^1.12.6",
+    "tinacms": "^2.10.1"
   }
 }
