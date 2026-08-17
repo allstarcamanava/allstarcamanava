@@ -37,6 +37,7 @@ export default defineConfig({
                 create: false,
                 delete: false,
             },
+            global: true,
         },
         fields: [
           {
