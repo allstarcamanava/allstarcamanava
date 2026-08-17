@@ -2,8 +2,8 @@
   "name": "rotary-eclub-camanava-site",
   "private": true,
   "scripts": {
-    "dev": "tinacms dev -c \"jekyll serve\"",
-    "build": "tinacms build && jekyll build"
+    "dev": "tinacms dev -c \"bundle exec jekyll serve\"",
+    "build": "tinacms build && bundle exec jekyll build"
   },
   "devDependencies": {
     "tinacms": "^2",
