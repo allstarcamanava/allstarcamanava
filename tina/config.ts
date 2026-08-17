@@ -33,8 +33,10 @@ export default defineConfig({
         format: "yaml",
         match: { include: "site" },
         ui: {
-          allowedActions: { create: false, delete: false },
-          global: true,
+            allowedActions: {
+                create: false,
+                delete: false,
+            },
         },
         fields: [
           {
