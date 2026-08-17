@@ -3,7 +3,7 @@ import { defineConfig } from "tinacms";
 const branch =
   process.env.TINA_BRANCH ||
   process.env.HEAD ||
-  "master"; // or whatever branch TinaCloud is using
+  "main";
 
 export default defineConfig({
   branch,
