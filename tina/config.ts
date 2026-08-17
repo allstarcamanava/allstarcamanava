@@ -10,16 +10,19 @@ export default defineConfig({
   clientId: process.env.NEXT_PUBLIC_TINA_CLIENT_ID || "",
   token: process.env.TINA_TOKEN || "",
   build: {
+    // Tina will generate the admin app into _site/admin
     outputFolder: "admin",
-    publicFolder: "./",
+    // Jekyll’s build output folder
+    publicFolder: "_site",
   },
   media: {
     tina: {
       mediaRoot: "assets/uploads",
-      publicFolder: "./",
+      // Media URLs are relative to the built site
+      publicFolder: "_site",
     },
   },
- schema: {
+  schema: {
     collections: [
       // ---- Site-wide copy: hero, about, contact, stats ------
       {
@@ -42,7 +45,12 @@ export default defineConfig({
               { type: "string", name: "heading_line1", label: "Headline (part 1)" },
               { type: "string", name: "heading_emphasis", label: "Headline (emphasized word)" },
               { type: "string", name: "heading_line2", label: "Headline (part 2)" },
-              { type: "string", name: "description", label: "Description", ui: { component: "textarea" } },
+              {
+                type: "string",
+                name: "description",
+                label: "Description",
+                ui: { component: "textarea" },
+              },
             ],
           },
           {
@@ -51,7 +59,12 @@ export default defineConfig({
             label: "About — Intro",
             fields: [
               { type: "string", name: "eyebrow", label: "Eyebrow label" },
-              { type: "string", name: "intro", label: "Intro paragraph", ui: { component: "textarea" } },
+              {
+                type: "string",
+                name: "intro",
+                label: "Intro paragraph",
+                ui: { component: "textarea" },
+              },
               { type: "string", name: "quote", label: "Pull quote" },
             ],
           },
@@ -70,11 +83,31 @@ export default defineConfig({
             label: "Contact Info",
             fields: [
               { type: "string", name: "email", label: "Email address" },
-              { type: "boolean", name: "phone_available", label: "Phone number available?" },
-              { type: "string", name: "phone_number", label: "Phone number (e.g. +639171234567)" },
-              { type: "string", name: "service_area", label: "Service area description" },
-              { type: "string", name: "address_note", label: "Address note / placeholder text" },
-              { type: "string", name: "facebook_url", label: "Facebook page URL" },
+              {
+                type: "boolean",
+                name: "phone_available",
+                label: "Phone number available?",
+              },
+              {
+                type: "string",
+                name: "phone_number",
+                label: "Phone number (e.g. +639171234567)",
+              },
+              {
+                type: "string",
+                name: "service_area",
+                label: "Service area description",
+              },
+              {
+                type: "string",
+                name: "address_note",
+                label: "Address note / placeholder text",
+              },
+              {
+                type: "string",
+                name: "facebook_url",
+                label: "Facebook page URL",
+              },
             ],
           },
         ],
@@ -87,7 +120,10 @@ export default defineConfig({
         path: "_data",
         format: "yaml",
         match: { include: "services" },
-        ui: { allowedActions: { create: false, delete: false }, global: true },
+        ui: {
+          allowedActions: { create: false, delete: false },
+          global: true,
+        },
         fields: [
           {
             type: "object",
@@ -96,13 +132,23 @@ export default defineConfig({
             list: true,
             ui: {
               itemProps: (item) => ({ label: item?.title }),
-              defaultItem: { number: "0X", emoji: "✨", title: "New Service", description: "" },
+              defaultItem: {
+                number: "0X",
+                emoji: "✨",
+                title: "New Service",
+                description: "",
+              },
             },
             fields: [
               { type: "string", name: "number", label: "Number (e.g. 01)" },
               { type: "string", name: "emoji", label: "Emoji" },
               { type: "string", name: "title", label: "Title" },
-              { type: "string", name: "description", label: "Description", ui: { component: "textarea" } },
+              {
+                type: "string",
+                name: "description",
+                label: "Description",
+                ui: { component: "textarea" },
+              },
             ],
           },
         ],
@@ -115,7 +161,10 @@ export default defineConfig({
         path: "_data",
         format: "yaml",
         match: { include: "history" },
-        ui: { allowedActions: { create: false, delete: false }, global: true },
+        ui: {
+          allowedActions: { create: false, delete: false },
+          global: true,
+        },
         fields: [
           {
             type: "object",
@@ -124,12 +173,21 @@ export default defineConfig({
             list: true,
             ui: {
               itemProps: (item) => ({ label: item?.title }),
-              defaultItem: { number: "0X", title: "New Milestone", description: "" },
+              defaultItem: {
+                number: "0X",
+                title: "New Milestone",
+                description: "",
+              },
             },
             fields: [
               { type: "string", name: "number", label: "Number (e.g. 01)" },
               { type: "string", name: "title", label: "Title" },
-              { type: "string", name: "description", label: "Description", ui: { component: "textarea" } },
+              {
+                type: "string",
+                name: "description",
+                label: "Description",
+                ui: { component: "textarea" },
+              },
             ],
           },
         ],
@@ -142,7 +200,10 @@ export default defineConfig({
         path: "_data",
         format: "yaml",
         match: { include: "bulletin" },
-        ui: { allowedActions: { create: false, delete: false }, global: true },
+        ui: {
+          allowedActions: { create: false, delete: false },
+          global: true,
+        },
         fields: [
           {
             type: "object",
@@ -151,12 +212,21 @@ export default defineConfig({
             list: true,
             ui: {
               itemProps: (item) => ({ label: item?.title }),
-              defaultItem: { icon: "📌", title: "New Post", description: "" },
+              defaultItem: {
+                icon: "📌",
+                title: "New Post",
+                description: "",
+              },
             },
             fields: [
               { type: "string", name: "icon", label: "Emoji icon" },
               { type: "string", name: "title", label: "Title" },
-              { type: "string", name: "description", label: "Description", ui: { component: "textarea" } },
+              {
+                type: "string",
+                name: "description",
+                label: "Description",
+                ui: { component: "textarea" },
+              },
             ],
           },
         ],
