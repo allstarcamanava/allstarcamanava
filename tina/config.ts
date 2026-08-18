@@ -10,6 +10,12 @@ export default defineConfig({
   branch,
   clientId: process.env.NEXT_PUBLIC_TINA_CLIENT_ID || "",
   token: process.env.TINA_TOKEN || "",
+
+    // ADD THIS BLOCK HERE TO BYPASS TINACLOUD VALIDATION:
+  client: {
+    skip: true,
+  },  
+    
   build: {
     // Tina will generate the admin app into _site/admin
     outputFolder: "admin",
