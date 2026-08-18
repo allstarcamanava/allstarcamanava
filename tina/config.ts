@@ -8,8 +8,8 @@ const branch =
 
 export default defineConfig({
   branch,
-  clientId: "",
-  token: "",
+  clientId: "localhost",
+  token: "localhost",
 
     // ADD THIS BLOCK HERE TO BYPASS TINACLOUD VALIDATION:
   client: {
