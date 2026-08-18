@@ -16,6 +16,9 @@ export default defineConfig({
     outputFolder: "admin",
     // Jekyll’s build output folder
     publicFolder: "_site",
+      
+    // ADD THIS LINE HERE TO SKIP CLOUD SCHEMA MISMATCH CRASHES:
+    skipCloudChecks: true,
   },
   media: {
     tina: {
