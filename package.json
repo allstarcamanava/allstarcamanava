@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "dev": "tinacms dev -c \"bundle exec jekyll serve\"",
-    "build": "bundle exec jekyll build && tinacms build --local --isLocal"
+    "build": "bundle exec jekyll build && tinacms build --local --skip-cloud-checks"
 
 
   },
