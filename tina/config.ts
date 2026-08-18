@@ -8,8 +8,11 @@ const branch =
 
 export default defineConfig({
   branch,
-  clientId: "localhost",
-  token: "localhost",
+  clientId: "",
+  token: "",
+
+    // FORCE LOCAL-ONLY PROCESSING BY REDIRECTING ENGINE ENDPOINTS:
+    contentApiUrlOverride: "/api/tina",
 
     // ADD THIS BLOCK HERE TO BYPASS TINACLOUD VALIDATION:
   client: {
