@@ -8,16 +8,8 @@ const branch =
 
 export default defineConfig({
   branch,
-  clientId: "",
-  token: "",
-
-    // FIXED: Native property name pointing to a valid dummy external mock URL structure
-    contentApiUrl: "https://example.com",
-
-    // ADD THIS BLOCK HERE TO BYPASS TINACLOUD VALIDATION:
-  client: {
-    skip: true,
-  },  
+  clientId: process.env.NEXT_PUBLIC_TINA_CLIENT_ID || "",
+  token: process.env.TINA_TOKEN || "", 
     
   build: {
     // Tina will generate the admin app into _site/admin
