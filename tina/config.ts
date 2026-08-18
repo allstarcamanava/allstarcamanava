@@ -11,8 +11,8 @@ export default defineConfig({
   clientId: "",
   token: "",
 
-    // FORCE LOCAL-ONLY PROCESSING BY REDIRECTING ENGINE ENDPOINTS:
-    contentApiUrlOverride: "/api/tina",
+    // FIXED: Native property name pointing to a valid dummy external mock URL structure
+    contentApiUrl: "https://example.com",
 
     // ADD THIS BLOCK HERE TO BYPASS TINACLOUD VALIDATION:
   client: {
