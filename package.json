@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "dev": "tinacms dev -c \"bundle exec jekyll serve\"",
-    "build": "bundle exec jekyll build && tinacms build --local"
+    "build": "bundle exec jekyll build && NEXT_PUBLIC_TINA_CLIENT_ID=\"12345678-1234-1234-1234-1234567890ab\" TINA_TOKEN=\"\" tinacms build --local"
 
 
   },
