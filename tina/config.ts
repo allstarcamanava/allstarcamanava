@@ -40,11 +40,14 @@ export default defineConfig({
   schema: {
     collections: [
       // ---- Site-wide copy: hero, about, contact, stats ------
-       {
+        {
         name: "site",
         label: "Site Settings",
-        path: "_data/site.yaml",
+        path: "_data",
         format: "yaml",
+        match: { 
+          include: "site" 
+        },
         ui: {
             allowedActions: {
                 create: false,
@@ -52,7 +55,6 @@ export default defineConfig({
             },
             global: true,
         },
-
         fields: [
           {
             type: "object",
@@ -130,6 +132,7 @@ export default defineConfig({
           },
         ],
       },
+
 
       // ---- Services grid -------------------------------------
       {
