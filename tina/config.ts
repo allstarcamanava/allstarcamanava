@@ -44,7 +44,7 @@ export default defineConfig({
         name: "site",
         label: "Site Settings",
         path: "_data",
-        format: "yaml",
+        format: "yml", // 💡 Changed from "yaml" to "yml"
         match: { 
           include: "site" 
         },
